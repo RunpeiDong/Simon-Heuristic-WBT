@@ -126,6 +126,8 @@ One push on the torso, 800 runs per strength on 50 test motions, with hidden dis
 **MimicNow is the hardest to push over**; ours comes back to its place most often. A tracker that does not read its position cannot know that it was moved: without any push those four are in place in only 6 to 27 % of the runs.
 <!-- /pushes -->
 
+**Not the same practice.** HERO-S was not trained on shoves of this strength. Our agents practised shoves of 20 to 70 N·s in the last two hours of the learning, so this comparison favours ours. Before that practice, an interim program reached 56 % against 21 % for HERO-S in the same test on other motions.
+
 <details>
 <summary>Where the tests come from</summary>
 
