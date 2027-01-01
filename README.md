@@ -38,7 +38,7 @@
 <p align="center"><sub>All in simulation.</sub></p>
 <!-- /numbers -->
 
-**SIMON (Heuristic HERO-S) v1.0** is a tracker for the Unitree G1: a program of about 160 KB of C and Python that makes the robot follow a motion at its place in the world. Coding agents developed it
+**SIMON (Heuristic HERO-S) v1.0** is a tracker for the Unitree G1: a program of about 160 KB of C and Python that makes the robot follow a motion at its place in the world. At run time it also needs the MuJoCo library (about 10 MB) for the robot's kinematics and dynamics. Coding agents developed it
 from the [open-source program of Xie, Wang, & Yue](https://fxxie2.github.io/cbwbt_blog/), working as
 [SIMON](https://simon-agentic-humanoid.github.io/) does ([paper](https://arxiv.org/abs/2612.35514)): sessions that share experience and skills, with physics as the judge. SIMON's sessions write programs for motions, which
 a learned tracker, HERO-S, executes. Here they work on the tracker itself.
