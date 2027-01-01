@@ -223,6 +223,7 @@ python lab.py promote runs/demo/sessions/s1/work --session s1 --note "the finish
 - **Nothing has run on a real robot yet.** All results are from simulation, and the program plans with the model that is simulated, apart from the randomization.
 - It needs a measured base, position and heading. The odometry errors here are a model.
 - It knows one robot, the G1 with 29 joints.
+- **One motor differs for two of the compared networks.** The simulated G1 has the 88 N·m hip pitch motor; HERO-S and SONIC v1.0 were made for the version with 139 N·m. [Measured again with that motor](docs/trackers.md#the-hip-motor), no rank changes.
 - Hardest: strong shoves, high jumps with turns, sprints from standing, and floors with friction below 0.4.
 - Runs repeat bit by bit, unless a step takes more than about 15 ms and an emergency stop ends the planning.
 - **It trusts every frame of the reference.** One broken frame within its 1 s of preview can make it fall, and a motion that floats above the floor is followed in the air. Check references first: `examples/track_my_motion.py` warns about jumps, and `--hold-end` repeats the last good frame.
