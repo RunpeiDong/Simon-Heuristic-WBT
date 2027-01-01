@@ -1,0 +1,23 @@
+{
+ "n": 21,
+ "session": "s1",
+ "note": "FINAL BUNDLE on v20: flips (s7: reference played in the time that gravity gives, ballistic launch), cartwheel threshold (s4), flight rules for long flights (s1), filter feels strong shoves and raises the storm flag at once (s3), storm factors (s6), filter contacts solved to the end and noise of the odometry's orientation measured (s3)",
+ "hash": "b67dd6cb4ddcdfdb",
+ "tries": 0,
+ "quiet_ms": 3.66,
+ "decision": "accepted by decision of the coordinator, gate neutral: loss -0.0020 [-0.0059, +0.0020], +19 finished runs of 3,920, no condition worse by more than 0.5 %; rule fixed at 22:19 before the result; reason: flips (58 clips, clean seeds 0-3: 168 of 232, v20 with the flip patch: 142), which the gate hardly draws, and strong shoves",
+ "gate": {
+  "time": "2026-12-31 22:25:01",
+  "loss": -0.00201,
+  "ci": [
+   -0.00592,
+   0.00205
+  ],
+  "runs": 3920,
+  "successes": 19,
+  "decision": "accepted by decision of the coordinator, gate neutral: loss -0.0020 [-0.0059, +0.0020], +19 finished runs of 3,920, no condition worse by more than 0.5 %; rule fixed at 22:19 before the result; reason: flips (58 clips, clean seeds 0-3: 168 of 232, v20 with the flip patch: 142), which the gate hardly draws, and strong shoves"
+ },
+ "lessons": [
+  "E204"
+ ]
+}

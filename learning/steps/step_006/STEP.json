@@ -1,0 +1,22 @@
+{
+ "n": 6,
+ "session": "s4",
+ "note": "load in each palm as a state of the filter (0.15 kg rms after 0.5 s), fed to the planner's model; palm orientation in the world as a planner cost; second sweep only if the first moved the plan (s2)",
+ "hash": "bc837ec7970f1c1a",
+ "tries": 0,
+ "quiet_ms": 2.4,
+ "gate": {
+  "time": "2026-12-31 16:48:11",
+  "loss": -0.01863,
+  "ci": [
+   -0.0338,
+   -0.00138
+  ],
+  "runs": 780,
+  "successes": 4
+ },
+ "lessons": [
+  "E019",
+  "E034"
+ ]
+}

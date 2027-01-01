@@ -1,0 +1,27 @@
+{
+ "n": 20,
+ "session": "s5",
+ "note": "(1) s5: references lowered by their least gap within +-0.3 s (palm goals and flips stay), feet aimed 2 cm wider, height x6 in low postures; (2) s6 and s2: storm factors after strong shoves (rates x2, arm posture x.3, command range x1.7, feet x.7, palms 0, fade .03)",
+ "hash": "a061559ce431030f",
+ "tries": 0,
+ "quiet_ms": 3.65,
+ "gate": {
+  "time": "2026-12-31 21:51:51",
+  "loss": -0.005,
+  "ci": [
+   -0.00881,
+   -0.00119
+  ],
+  "runs": 3920,
+  "successes": 33
+ },
+ "lessons": [
+  "E167",
+  "E174",
+  "E185",
+  "E191",
+  "E198",
+  "E201",
+  "E209"
+ ]
+}

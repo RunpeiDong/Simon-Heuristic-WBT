@@ -1,0 +1,8 @@
+{
+ "preview": false,
+ "step": 21,
+ "about": "Computing time of one step on one core of an Apple laptop, over all runs of the benchmark of Xie, Wang, & Yue.",
+ "runs": 2280,
+ "median_ms": 2.47,
+ "slowest_ms": 15.96
+}

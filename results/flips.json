@@ -1,0 +1,18 @@
+{
+ "preview": false,
+ "step": 21,
+ "about": "All 58 flips of BONES-SEED, clean: one run each, train: four. Only a fall ends a run.",
+ "motions": 58,
+ "rows": [
+  {
+   "condition": "clean",
+   "runs": 58,
+   "finished": 40
+  },
+  {
+   "condition": "train",
+   "runs": 232,
+   "finished": 132
+  }
+ ]
+}

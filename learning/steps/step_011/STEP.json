@@ -1,0 +1,27 @@
+{
+ "n": 11,
+ "session": "s6",
+ "note": "dry friction and stiffness identified for the arm drives too (damping: legs and waist only)",
+ "hash": "bb9f62020b95f9eb",
+ "tries": 0,
+ "quiet_ms": 2.91,
+ "gate": {
+  "time": "2026-12-31 17:44:33",
+  "loss": -0.00739,
+  "ci": [
+   -0.0136,
+   -0.00108
+  ],
+  "runs": 1770,
+  "successes": 8
+ },
+ "lessons": [
+  "E045",
+  "E055",
+  "E059",
+  "E060",
+  "E061",
+  "E063",
+  "E066"
+ ]
+}

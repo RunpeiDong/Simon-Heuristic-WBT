@@ -1,0 +1,25 @@
+{
+ "n": 15,
+ "session": "s1",
+ "note": "BUNDLE of eight sessions: faster return after disturbances + flight rules (s1), kneeling, exact stages, slimmed rules (s5), flat soles on raised heels + alarm (s7), bank filter for velocity (s3), second refit of all gains + cold start sweeps (s2), no throttling of soft drives, palm constants (s4), no thrown legs (s6)",
+ "hash": "f36585783ae10df4",
+ "tries": 0,
+ "quiet_ms": 3.26,
+ "gate": {
+  "time": "2026-12-31 19:12:40",
+  "loss": -0.01558,
+  "ci": [
+   -0.01952,
+   -0.0116
+  ],
+  "runs": 3190,
+  "successes": 20
+ },
+ "lessons": [
+  "E078",
+  "E083",
+  "E095",
+  "E097",
+  "E106"
+ ]
+}

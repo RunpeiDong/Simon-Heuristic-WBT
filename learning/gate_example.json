@@ -1,0 +1,6 @@
+{
+ "about": "A toy gate on the example motion, to try the lab without any dataset. Far too small to judge a real change.",
+ "fixed": "example",
+ "fresh": {"train": 0, "hard": 0, "clean": 0, "push": 0},
+ "limits": {"lost_share": 0.005, "start_ms": 1.7, "step_ms": 4.5, "slow_ms": 25, "slow_ratio": 1.5, "faults": 5, "source_kb": 180}
+}

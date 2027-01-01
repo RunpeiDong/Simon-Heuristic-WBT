@@ -1,0 +1,167 @@
+{
+ "preview": false,
+ "step": 21,
+ "about": "Every fourth of the 129,514 standard motions of BONES-SEED, one run each, at most 20 s; only a fall ends a run. Errors in the world frame, means over the runs without a fall.",
+ "rows": [
+  {
+   "tracker": "ours",
+   "name": "SIMON (Heuristic HERO-S)",
+   "reads_position": true,
+   "clean": {
+    "runs": 32379,
+    "finished": 32270,
+    "fell": 109,
+    "base_cm": 0.92,
+    "palms_cm": 1.21,
+    "bodies_cm": 2.03,
+    "heading_deg": 0.91,
+    "palm_deg": 2.26,
+    "joint_deg": 1.18
+   },
+   "train": {
+    "runs": 32379,
+    "finished": 32014,
+    "fell": 365,
+    "base_cm": 3.48,
+    "palms_cm": 3.49,
+    "bodies_cm": 4.61,
+    "heading_deg": 1.87,
+    "palm_deg": 3.76,
+    "joint_deg": 1.82
+   }
+  },
+  {
+   "tracker": "hero_s",
+   "name": "HERO-S",
+   "reads_position": true,
+   "clean": {
+    "runs": 32379,
+    "finished": 31344,
+    "fell": 1035,
+    "base_cm": 3.78,
+    "palms_cm": 4.77,
+    "bodies_cm": 5.26,
+    "heading_deg": 2.57,
+    "palm_deg": 9.26
+   },
+   "train": {
+    "runs": 32379,
+    "finished": 28942,
+    "fell": 3437,
+    "base_cm": 7.31,
+    "palms_cm": 7.97,
+    "bodies_cm": 8.73,
+    "heading_deg": 3.81,
+    "palm_deg": 11.05
+   }
+  },
+  {
+   "tracker": "cbwbt",
+   "name": "Xie, Wang, & Yue",
+   "reads_position": false,
+   "clean": {
+    "runs": 32379,
+    "finished": 31834,
+    "fell": 545,
+    "base_cm": 8.94,
+    "palms_cm": 9.91,
+    "bodies_cm": 8.69,
+    "heading_deg": 1.31,
+    "palm_deg": 4.53,
+    "joint_deg": 1.68
+   },
+   "train": {
+    "runs": 32379,
+    "finished": 30904,
+    "fell": 1475,
+    "base_cm": 21.02,
+    "palms_cm": 22.35,
+    "bodies_cm": 21.34,
+    "heading_deg": 6.31,
+    "palm_deg": 11.96,
+    "joint_deg": 2.56
+   }
+  },
+  {
+   "tracker": "heuristic_humanoid",
+   "name": "heuristic-humanoid (Zichong's)",
+   "reads_position": false,
+   "clean": {
+    "runs": 32379,
+    "finished": 27551,
+    "fell": 4828,
+    "base_cm": 27.96,
+    "palms_cm": 29.11,
+    "bodies_cm": 29.25,
+    "heading_deg": 10.32,
+    "palm_deg": 12.23,
+    "joint_deg": 3.39
+   },
+   "train": {
+    "runs": 32379,
+    "finished": 17009,
+    "fell": 15370,
+    "base_cm": 49.26,
+    "palms_cm": 50.59,
+    "bodies_cm": 50.47,
+    "heading_deg": 16.49,
+    "palm_deg": 20.63,
+    "joint_deg": 4.56
+   }
+  },
+  {
+   "tracker": "sonic",
+   "name": "SONIC v1.0",
+   "reads_position": false,
+   "clean": {
+    "runs": 32379,
+    "finished": 32301,
+    "fell": 78,
+    "base_cm": 11.3,
+    "palms_cm": 12.41,
+    "bodies_cm": 12.18,
+    "heading_deg": 2.61,
+    "palm_deg": 14.23,
+    "joint_deg": 5.36
+   },
+   "train": {
+    "runs": 32379,
+    "finished": 30231,
+    "fell": 2148,
+    "base_cm": 24.74,
+    "palms_cm": 25.8,
+    "bodies_cm": 25.4,
+    "heading_deg": 6.88,
+    "palm_deg": 16.28,
+    "joint_deg": 5.96
+   }
+  },
+  {
+   "tracker": "mimicnow",
+   "name": "MimicNow",
+   "reads_position": false,
+   "clean": {
+    "runs": 32379,
+    "finished": 32357,
+    "fell": 22,
+    "base_cm": 7.86,
+    "palms_cm": 9.14,
+    "bodies_cm": 8.62,
+    "heading_deg": 1.33,
+    "palm_deg": 5.63,
+    "joint_deg": 3.27
+   },
+   "train": {
+    "runs": 32379,
+    "finished": 32086,
+    "fell": 293,
+    "base_cm": 22.98,
+    "palms_cm": 24.57,
+    "bodies_cm": 23.94,
+    "heading_deg": 2.56,
+    "palm_deg": 9.36,
+    "joint_deg": 4.0
+   }
+  }
+ ]
+}

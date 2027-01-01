@@ -1,0 +1,26 @@
+{
+ "n": 16,
+ "session": "s4",
+ "note": "reference read at the very moment the command arrives (between its frames: lag/4 + rest) instead of the nearest 20 ms frame; start prior 2.2 cm; the X2's gain corrections for delay removed",
+ "hash": "2ac4e14c3388b252",
+ "tries": 0,
+ "quiet_ms": 3.35,
+ "gate": {
+  "time": "2026-12-31 19:39:46",
+  "loss": -0.00454,
+  "ci": [
+   -0.00819,
+   -0.00077
+  ],
+  "runs": 3190,
+  "successes": 11
+ },
+ "lessons": [
+  "E093",
+  "E108",
+  "E113",
+  "E115",
+  "E123",
+  "E125"
+ ]
+}

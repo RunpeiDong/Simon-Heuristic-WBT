@@ -1,0 +1,24 @@
+{
+ "n": 4,
+ "session": "s6",
+ "note": "planning horizon 16 -> 23 steps (0.46 s), paid for by a leaner Python wrapper (-0.33 ms) and 512-bit lanes (-0.1 ms)",
+ "hash": "434b1c2c0e3e0909",
+ "tries": 0,
+ "quiet_ms": 1.76,
+ "gate": {
+  "time": "2026-12-31 16:30:08",
+  "loss": -0.02342,
+  "ci": [
+   -0.04091,
+   -0.00595
+  ],
+  "runs": 780,
+  "successes": 5
+ },
+ "lessons": [
+  "E012",
+  "E016",
+  "E020",
+  "E025"
+ ]
+}

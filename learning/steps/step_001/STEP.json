@@ -1,0 +1,25 @@
+{
+ "n": 1,
+ "session": "s5",
+ "note": "plan.c solve(): row updates rounded to 4 columns ran past column V (G1: V=35) into the next row and stack memory -> right-arm pivots garbage, all planner faults; rows now padded. Heading from the odometry as twist about the vertical instead of a yaw angle that is singular on all fours",
+ "hash": "5c804b19f9390a6d",
+ "tries": 0,
+ "gate": {
+  "time": "2026-12-31 16:04:37",
+  "loss": -0.03291,
+  "ci": [
+   -0.05669,
+   -0.01153
+  ],
+  "runs": 780,
+  "successes": 37
+ },
+ "lessons": [
+  "E002",
+  "E003",
+  "E018",
+  "E021",
+  "E022",
+  "E029"
+ ]
+}

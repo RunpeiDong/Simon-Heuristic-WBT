@@ -1,0 +1,24 @@
+{
+ "n": 8,
+ "session": "s7",
+ "note": "footstep plan: convex QP over the visible second (pendulum above its pressure point; landings within the leg's reach and CoP as variables) shifts bodies and footholds by 70 % of its path; replaces the run/brake/slip/leap edits",
+ "hash": "5a224debc2b849b8",
+ "tries": 0,
+ "quiet_ms": 2.73,
+ "gate": {
+  "time": "2026-12-31 17:14:53",
+  "loss": -0.00863,
+  "ci": [
+   -0.01643,
+   -0.00059
+  ],
+  "runs": 1770,
+  "successes": 2
+ },
+ "lessons": [
+  "E032",
+  "E046",
+  "E047",
+  "E056"
+ ]
+}

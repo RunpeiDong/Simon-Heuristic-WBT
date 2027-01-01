@@ -1,0 +1,25 @@
+{
+ "n": 18,
+ "session": "s6",
+ "note": "repeatable: no clock but the emergency stop (s2). Exact steps only in the first stage, instead up to 4 sweeps, horizon 27 (0.54 s). Filter: saturated motors no longer teach the drive gains (error 3.9 -> 2.4 %), dry friction as a steep implicit damping (unbiased now), drive states leave the filter after 2 s. 14 % faster",
+ "hash": "38e5d4f7f4e3bc8e",
+ "tries": 0,
+ "quiet_ms": 3.37,
+ "gate": {
+  "time": "2026-12-31 20:24:35",
+  "loss": -0.00731,
+  "ci": [
+   -0.01172,
+   -0.0028
+  ],
+  "runs": 3920,
+  "successes": 22
+ },
+ "lessons": [
+  "E117",
+  "E128",
+  "E130",
+  "E132",
+  "E146"
+ ]
+}

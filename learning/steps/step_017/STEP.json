@@ -1,0 +1,25 @@
+{
+ "n": 17,
+ "session": "s3",
+ "note": "filter: the odometry's orientation (no noise, constant offsets, aged) shows tilt and spin; vertical velocity from the odometry bank; 27 noise constants refitted; floor friction learned from 50 ms on instead of 100; out-of-row index in odometer() fixed",
+ "hash": "999a94ce97a553ae",
+ "tries": 0,
+ "quiet_ms": 3.26,
+ "gate": {
+  "time": "2026-12-31 19:57:05",
+  "loss": -0.00423,
+  "ci": [
+   -0.00836,
+   -0.00048
+  ],
+  "runs": 3190,
+  "successes": 9
+ },
+ "lessons": [
+  "E104",
+  "E107",
+  "E120",
+  "E122",
+  "E129"
+ ]
+}

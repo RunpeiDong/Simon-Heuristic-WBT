@@ -1,0 +1,23 @@
+{
+ "n": 13,
+ "session": "s2",
+ "note": "all gains refitted by a random design (82 samples of 48 parameters on BONES motions): softer but faster floor in the plan, legs closer to the reference, capture goal weaker to the feet's centre, smaller steps of the sweep; friction allowance .8",
+ "hash": "a56f2ffc93d8f902",
+ "tries": 0,
+ "quiet_ms": 2.92,
+ "gate": {
+  "time": "2026-12-31 17:57:37",
+  "loss": -0.00988,
+  "ci": [
+   -0.01652,
+   -0.0034
+  ],
+  "runs": 1770,
+  "successes": 23
+ },
+ "lessons": [
+  "E050",
+  "E058",
+  "E062"
+ ]
+}

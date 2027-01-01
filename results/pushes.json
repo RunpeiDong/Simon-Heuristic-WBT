@@ -1,0 +1,1117 @@
+{
+ "preview": false,
+ "step": 21,
+ "about": "One horizontal push on the torso for 0.1 s from eight directions, 40 N·s are 400 N; condition train without its own shoves, the clock that the planners read is stopped. 50 motions of the test lists, ten each of standing, walking, running, dancing and on the floor, two draws: 800 runs per strength and tracker, 100 without a push. Falls before the push count too. Intervals: 95 %, bootstrap over motions.",
+ "rows": [
+  {
+   "tracker": "ours",
+   "name": "SIMON (Heuristic HERO-S)",
+   "reads_position": true,
+   "up": {
+    "0": {
+     "runs": 100,
+     "finished": 98,
+     "interval": [
+      95.0,
+      100.0
+     ]
+    },
+    "10": {
+     "runs": 800,
+     "finished": 780,
+     "interval": [
+      94.5,
+      99.75
+     ]
+    },
+    "20": {
+     "runs": 800,
+     "finished": 767,
+     "interval": [
+      92.63,
+      98.62
+     ]
+    },
+    "30": {
+     "runs": 800,
+     "finished": 708,
+     "interval": [
+      84.13,
+      92.75
+     ]
+    },
+    "40": {
+     "runs": 800,
+     "finished": 610,
+     "interval": [
+      70.0,
+      82.25
+     ]
+    },
+    "50": {
+     "runs": 800,
+     "finished": 468,
+     "interval": [
+      51.12,
+      65.87
+     ]
+    },
+    "60": {
+     "runs": 800,
+     "finished": 308,
+     "interval": [
+      30.63,
+      46.88
+     ]
+    },
+    "80": {
+     "runs": 800,
+     "finished": 167,
+     "interval": [
+      13.0,
+      30.25
+     ]
+    },
+    "100": {
+     "runs": 800,
+     "finished": 108,
+     "interval": [
+      5.87,
+      22.63
+     ]
+    },
+    "120": {
+     "runs": 800,
+     "finished": 95,
+     "interval": [
+      4.62,
+      21.0
+     ]
+    }
+   },
+   "in_place": {
+    "0": {
+     "runs": 100,
+     "finished": 98,
+     "interval": [
+      95.0,
+      100.0
+     ]
+    },
+    "10": {
+     "runs": 800,
+     "finished": 779,
+     "interval": [
+      94.25,
+      99.75
+     ]
+    },
+    "20": {
+     "runs": 800,
+     "finished": 764,
+     "interval": [
+      92.13,
+      98.38
+     ]
+    },
+    "30": {
+     "runs": 800,
+     "finished": 703,
+     "interval": [
+      83.0,
+      92.25
+     ]
+    },
+    "40": {
+     "runs": 800,
+     "finished": 604,
+     "interval": [
+      69.0,
+      81.87
+     ]
+    },
+    "50": {
+     "runs": 800,
+     "finished": 458,
+     "interval": [
+      49.75,
+      64.88
+     ]
+    },
+    "60": {
+     "runs": 800,
+     "finished": 301,
+     "interval": [
+      29.75,
+      46.0
+     ]
+    },
+    "80": {
+     "runs": 800,
+     "finished": 158,
+     "interval": [
+      11.87,
+      29.13
+     ]
+    },
+    "100": {
+     "runs": 800,
+     "finished": 104,
+     "interval": [
+      5.5,
+      22.13
+     ]
+    },
+    "120": {
+     "runs": 800,
+     "finished": 87,
+     "interval": [
+      4.0,
+      19.88
+     ]
+    }
+   },
+   "half_fall": 54.25,
+   "half_fall_interval": [
+    50.6557,
+    58.2963
+   ],
+   "half_fall_by_kind": {
+    "stand": 57.2545,
+    "walk": 48.5092,
+    "run": 37.9483,
+    "dance": 52.4341,
+    "floor": null
+   },
+   "back_40": {
+    "runs": 610,
+    "share": 95.41
+   }
+  },
+  {
+   "tracker": "hero_s",
+   "name": "HERO-S",
+   "reads_position": true,
+   "up": {
+    "0": {
+     "runs": 100,
+     "finished": 86,
+     "interval": [
+      78.0,
+      93.0
+     ]
+    },
+    "10": {
+     "runs": 800,
+     "finished": 646,
+     "interval": [
+      72.5,
+      88.0
+     ]
+    },
+    "20": {
+     "runs": 800,
+     "finished": 585,
+     "interval": [
+      64.38,
+      81.25
+     ]
+    },
+    "30": {
+     "runs": 800,
+     "finished": 460,
+     "interval": [
+      48.25,
+      66.5
+     ]
+    },
+    "40": {
+     "runs": 800,
+     "finished": 296,
+     "interval": [
+      28.75,
+      46.0
+     ]
+    },
+    "50": {
+     "runs": 800,
+     "finished": 169,
+     "interval": [
+      13.5,
+      30.0
+     ]
+    },
+    "60": {
+     "runs": 800,
+     "finished": 110,
+     "interval": [
+      6.38,
+      22.75
+     ]
+    },
+    "80": {
+     "runs": 800,
+     "finished": 89,
+     "interval": [
+      4.0,
+      20.25
+     ]
+    },
+    "100": {
+     "runs": 800,
+     "finished": 81,
+     "interval": [
+      2.75,
+      18.62
+     ]
+    },
+    "120": {
+     "runs": 800,
+     "finished": 76,
+     "interval": [
+      2.0,
+      17.75
+     ]
+    }
+   },
+   "in_place": {
+    "0": {
+     "runs": 100,
+     "finished": 66,
+     "interval": [
+      55.0,
+      77.0
+     ]
+    },
+    "10": {
+     "runs": 800,
+     "finished": 501,
+     "interval": [
+      52.12,
+      72.75
+     ]
+    },
+    "20": {
+     "runs": 800,
+     "finished": 441,
+     "interval": [
+      44.75,
+      65.62
+     ]
+    },
+    "30": {
+     "runs": 800,
+     "finished": 322,
+     "interval": [
+      31.13,
+      49.5
+     ]
+    },
+    "40": {
+     "runs": 800,
+     "finished": 176,
+     "interval": [
+      16.0,
+      28.88
+     ]
+    },
+    "50": {
+     "runs": 800,
+     "finished": 74,
+     "interval": [
+      5.5,
+      13.75
+     ]
+    },
+    "60": {
+     "runs": 800,
+     "finished": 27,
+     "interval": [
+      1.38,
+      6.12
+     ]
+    },
+    "80": {
+     "runs": 800,
+     "finished": 2,
+     "interval": [
+      0.0,
+      0.63
+     ]
+    },
+    "100": {
+     "runs": 800,
+     "finished": 2,
+     "interval": [
+      0.0,
+      0.63
+     ]
+    },
+    "120": {
+     "runs": 800,
+     "finished": 0,
+     "interval": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "half_fall": 33.6585,
+   "half_fall_interval": [
+    28.9147,
+    37.8523
+   ],
+   "half_fall_by_kind": {
+    "stand": 38.4073,
+    "walk": 34.3102,
+    "run": 0.0,
+    "dance": 30.3007,
+    "floor": 103.9744
+   },
+   "back_40": {
+    "runs": 296,
+    "share": 44.93
+   }
+  },
+  {
+   "tracker": "cbwbt",
+   "name": "Xie, Wang, & Yue",
+   "reads_position": false,
+   "up": {
+    "0": {
+     "runs": 100,
+     "finished": 91,
+     "interval": [
+      85.0,
+      96.0
+     ]
+    },
+    "10": {
+     "runs": 800,
+     "finished": 715,
+     "interval": [
+      83.25,
+      94.5
+     ]
+    },
+    "20": {
+     "runs": 800,
+     "finished": 686,
+     "interval": [
+      79.63,
+      91.25
+     ]
+    },
+    "30": {
+     "runs": 800,
+     "finished": 609,
+     "interval": [
+      69.63,
+      82.25
+     ]
+    },
+    "40": {
+     "runs": 800,
+     "finished": 450,
+     "interval": [
+      48.88,
+      63.38
+     ]
+    },
+    "50": {
+     "runs": 800,
+     "finished": 314,
+     "interval": [
+      31.75,
+      47.25
+     ]
+    },
+    "60": {
+     "runs": 800,
+     "finished": 185,
+     "interval": [
+      15.75,
+      31.75
+     ]
+    },
+    "80": {
+     "runs": 800,
+     "finished": 108,
+     "interval": [
+      6.38,
+      22.5
+     ]
+    },
+    "100": {
+     "runs": 800,
+     "finished": 94,
+     "interval": [
+      4.62,
+      20.75
+     ]
+    },
+    "120": {
+     "runs": 800,
+     "finished": 89,
+     "interval": [
+      4.13,
+      20.13
+     ]
+    }
+   },
+   "in_place": {
+    "0": {
+     "runs": 100,
+     "finished": 27,
+     "interval": [
+      17.0,
+      38.0
+     ]
+    },
+    "10": {
+     "runs": 800,
+     "finished": 196,
+     "interval": [
+      16.88,
+      33.0
+     ]
+    },
+    "20": {
+     "runs": 800,
+     "finished": 145,
+     "interval": [
+      12.37,
+      25.0
+     ]
+    },
+    "30": {
+     "runs": 800,
+     "finished": 107,
+     "interval": [
+      7.37,
+      20.75
+     ]
+    },
+    "40": {
+     "runs": 800,
+     "finished": 77,
+     "interval": [
+      4.37,
+      16.38
+     ]
+    },
+    "50": {
+     "runs": 800,
+     "finished": 48,
+     "interval": [
+      2.0,
+      11.0
+     ]
+    },
+    "60": {
+     "runs": 800,
+     "finished": 27,
+     "interval": [
+      1.25,
+      6.0
+     ]
+    },
+    "80": {
+     "runs": 800,
+     "finished": 7,
+     "interval": [
+      0.0,
+      2.38
+     ]
+    },
+    "100": {
+     "runs": 800,
+     "finished": 5,
+     "interval": [
+      0.0,
+      1.75
+     ]
+    },
+    "120": {
+     "runs": 800,
+     "finished": 2,
+     "interval": [
+      0.0,
+      0.75
+     ]
+    }
+   },
+   "half_fall": 43.6765,
+   "half_fall_interval": [
+    39.4904,
+    48.1373
+   ],
+   "half_fall_by_kind": {
+    "stand": 49.4118,
+    "walk": 38.2982,
+    "run": 35.2777,
+    "dance": 40.5716,
+    "floor": null
+   },
+   "back_40": {
+    "runs": 450,
+    "share": 14.0
+   }
+  },
+  {
+   "tracker": "heuristic_humanoid",
+   "name": "heuristic-humanoid (Zichong's)",
+   "reads_position": false,
+   "up": {
+    "0": {
+     "runs": 100,
+     "finished": 42,
+     "interval": [
+      31.0,
+      53.0
+     ]
+    },
+    "10": {
+     "runs": 800,
+     "finished": 329,
+     "interval": [
+      30.38,
+      52.12
+     ]
+    },
+    "20": {
+     "runs": 800,
+     "finished": 292,
+     "interval": [
+      26.62,
+      46.75
+     ]
+    },
+    "30": {
+     "runs": 800,
+     "finished": 219,
+     "interval": [
+      19.0,
+      36.63
+     ]
+    },
+    "40": {
+     "runs": 800,
+     "finished": 154,
+     "interval": [
+      11.75,
+      28.25
+     ]
+    },
+    "50": {
+     "runs": 800,
+     "finished": 117,
+     "interval": [
+      7.37,
+      23.62
+     ]
+    },
+    "60": {
+     "runs": 800,
+     "finished": 95,
+     "interval": [
+      4.88,
+      20.87
+     ]
+    },
+    "80": {
+     "runs": 800,
+     "finished": 81,
+     "interval": [
+      2.25,
+      18.37
+     ]
+    },
+    "100": {
+     "runs": 800,
+     "finished": 80,
+     "interval": [
+      2.38,
+      18.37
+     ]
+    },
+    "120": {
+     "runs": 800,
+     "finished": 78,
+     "interval": [
+      2.0,
+      18.0
+     ]
+    }
+   },
+   "in_place": {
+    "0": {
+     "runs": 100,
+     "finished": 6,
+     "interval": [
+      1.0,
+      13.0
+     ]
+    },
+    "10": {
+     "runs": 800,
+     "finished": 50,
+     "interval": [
+      1.38,
+      12.63
+     ]
+    },
+    "20": {
+     "runs": 800,
+     "finished": 48,
+     "interval": [
+      1.38,
+      12.12
+     ]
+    },
+    "30": {
+     "runs": 800,
+     "finished": 32,
+     "interval": [
+      0.37,
+      9.25
+     ]
+    },
+    "40": {
+     "runs": 800,
+     "finished": 27,
+     "interval": [
+      0.13,
+      8.5
+     ]
+    },
+    "50": {
+     "runs": 800,
+     "finished": 14,
+     "interval": [
+      0.0,
+      4.75
+     ]
+    },
+    "60": {
+     "runs": 800,
+     "finished": 4,
+     "interval": [
+      0.0,
+      1.25
+     ]
+    },
+    "80": {
+     "runs": 800,
+     "finished": 0,
+     "interval": [
+      0.0,
+      0.0
+     ]
+    },
+    "100": {
+     "runs": 800,
+     "finished": 0,
+     "interval": [
+      0.0,
+      0.0
+     ]
+    },
+    "120": {
+     "runs": 800,
+     "finished": 0,
+     "interval": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "half_fall": 0.0,
+   "half_fall_interval": [
+    0.0,
+    13.4783
+   ],
+   "half_fall_by_kind": {
+    "stand": 19.0909,
+    "walk": 0.0,
+    "run": 0.0,
+    "dance": 0.0,
+    "floor": 100.0
+   },
+   "back_40": {
+    "runs": 154,
+    "share": 17.53
+   }
+  },
+  {
+   "tracker": "sonic",
+   "name": "SONIC v1.0",
+   "reads_position": false,
+   "up": {
+    "0": {
+     "runs": 100,
+     "finished": 87,
+     "interval": [
+      80.0,
+      93.0
+     ]
+    },
+    "10": {
+     "runs": 800,
+     "finished": 688,
+     "interval": [
+      79.13,
+      92.0
+     ]
+    },
+    "20": {
+     "runs": 800,
+     "finished": 662,
+     "interval": [
+      75.5,
+      89.12
+     ]
+    },
+    "30": {
+     "runs": 800,
+     "finished": 609,
+     "interval": [
+      68.13,
+      83.37
+     ]
+    },
+    "40": {
+     "runs": 800,
+     "finished": 481,
+     "interval": [
+      51.62,
+      68.5
+     ]
+    },
+    "50": {
+     "runs": 800,
+     "finished": 352,
+     "interval": [
+      36.0,
+      52.38
+     ]
+    },
+    "60": {
+     "runs": 800,
+     "finished": 237,
+     "interval": [
+      22.13,
+      38.12
+     ]
+    },
+    "80": {
+     "runs": 800,
+     "finished": 103,
+     "interval": [
+      5.87,
+      21.75
+     ]
+    },
+    "100": {
+     "runs": 800,
+     "finished": 79,
+     "interval": [
+      2.5,
+      18.5
+     ]
+    },
+    "120": {
+     "runs": 800,
+     "finished": 76,
+     "interval": [
+      2.25,
+      17.87
+     ]
+    }
+   },
+   "in_place": {
+    "0": {
+     "runs": 100,
+     "finished": 19,
+     "interval": [
+      10.0,
+      28.0
+     ]
+    },
+    "10": {
+     "runs": 800,
+     "finished": 113,
+     "interval": [
+      7.5,
+      22.0
+     ]
+    },
+    "20": {
+     "runs": 800,
+     "finished": 64,
+     "interval": [
+      3.25,
+      14.0
+     ]
+    },
+    "30": {
+     "runs": 800,
+     "finished": 37,
+     "interval": [
+      0.5,
+      10.25
+     ]
+    },
+    "40": {
+     "runs": 800,
+     "finished": 27,
+     "interval": [
+      0.13,
+      8.13
+     ]
+    },
+    "50": {
+     "runs": 800,
+     "finished": 19,
+     "interval": [
+      0.37,
+      5.12
+     ]
+    },
+    "60": {
+     "runs": 800,
+     "finished": 8,
+     "interval": [
+      0.13,
+      2.25
+     ]
+    },
+    "80": {
+     "runs": 800,
+     "finished": 1,
+     "interval": [
+      0.0,
+      0.37
+     ]
+    },
+    "100": {
+     "runs": 800,
+     "finished": 0,
+     "interval": [
+      0.0,
+      0.0
+     ]
+    },
+    "120": {
+     "runs": 800,
+     "finished": 0,
+     "interval": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "half_fall": 46.2791,
+   "half_fall_interval": [
+    41.0833,
+    51.6379
+   ],
+   "half_fall_by_kind": {
+    "stand": 52.5,
+    "walk": 42.5,
+    "run": 25.496,
+    "dance": 47.7778,
+    "floor": 95.0
+   },
+   "back_40": {
+    "runs": 481,
+    "share": 5.41
+   }
+  },
+  {
+   "tracker": "mimicnow",
+   "name": "MimicNow",
+   "reads_position": false,
+   "up": {
+    "0": {
+     "runs": 100,
+     "finished": 93,
+     "interval": [
+      87.0,
+      98.0
+     ]
+    },
+    "10": {
+     "runs": 800,
+     "finished": 740,
+     "interval": [
+      86.0,
+      97.62
+     ]
+    },
+    "20": {
+     "runs": 800,
+     "finished": 736,
+     "interval": [
+      85.62,
+      97.12
+     ]
+    },
+    "30": {
+     "runs": 800,
+     "finished": 717,
+     "interval": [
+      83.37,
+      94.75
+     ]
+    },
+    "40": {
+     "runs": 800,
+     "finished": 676,
+     "interval": [
+      77.75,
+      90.25
+     ]
+    },
+    "50": {
+     "runs": 800,
+     "finished": 583,
+     "interval": [
+      65.5,
+      79.63
+     ]
+    },
+    "60": {
+     "runs": 800,
+     "finished": 455,
+     "interval": [
+      48.88,
+      65.0
+     ]
+    },
+    "80": {
+     "runs": 800,
+     "finished": 214,
+     "interval": [
+      18.88,
+      35.88
+     ]
+    },
+    "100": {
+     "runs": 800,
+     "finished": 119,
+     "interval": [
+      7.5,
+      24.0
+     ]
+    },
+    "120": {
+     "runs": 800,
+     "finished": 89,
+     "interval": [
+      4.13,
+      20.25
+     ]
+    }
+   },
+   "in_place": {
+    "0": {
+     "runs": 100,
+     "finished": 21,
+     "interval": [
+      12.0,
+      31.0
+     ]
+    },
+    "10": {
+     "runs": 800,
+     "finished": 128,
+     "interval": [
+      9.0,
+      24.5
+     ]
+    },
+    "20": {
+     "runs": 800,
+     "finished": 83,
+     "interval": [
+      4.75,
+      17.5
+     ]
+    },
+    "30": {
+     "runs": 800,
+     "finished": 59,
+     "interval": [
+      2.5,
+      13.63
+     ]
+    },
+    "40": {
+     "runs": 800,
+     "finished": 48,
+     "interval": [
+      1.63,
+      12.0
+     ]
+    },
+    "50": {
+     "runs": 800,
+     "finished": 29,
+     "interval": [
+      0.37,
+      8.13
+     ]
+    },
+    "60": {
+     "runs": 800,
+     "finished": 14,
+     "interval": [
+      0.13,
+      4.13
+     ]
+    },
+    "80": {
+     "runs": 800,
+     "finished": 1,
+     "interval": [
+      0.0,
+      0.37
+     ]
+    },
+    "100": {
+     "runs": 800,
+     "finished": 0,
+     "interval": [
+      0.0,
+      0.0
+     ]
+    },
+    "120": {
+     "runs": 800,
+     "finished": 0,
+     "interval": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "half_fall": 64.5643,
+   "half_fall_interval": [
+    59.3464,
+    69.7758
+   ],
+   "half_fall_by_kind": {
+    "stand": 67.7914,
+    "walk": 61.037,
+    "run": 50.3102,
+    "dance": 62.6233,
+    "floor": null
+   },
+   "back_40": {
+    "runs": 676,
+    "share": 6.51
+   }
+  }
+ ]
+}

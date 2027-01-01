@@ -1,0 +1,34 @@
+{
+ "s1": {
+  "sets": "practice_lafan:0-20,practice_everyday:0-40,practice_floor:0-16",
+  "focus": "RECOVERING THE WORLD POSITION WHEN THE REFERENCE STANDS STILL OR MOVES LITTLE. Most failures are \"away\" (pelvis more than 0.5 m from the reference), many of them in nearly standing motions after a start off the reference or a shove. The planner forgives drift of the base by design, and with both reference feet planted it has no way to step back. Ideas to examine, not orders: a rule that inserts corrective steps when the measured base is off and the reference stands; a larger or error-dependent pull; timing by the capture point."
+ },
+ "s2": {
+  "sets": "practice_lafan:20-40,practice_everyday:40-80,practice_floor:16-32",
+  "focus": "GLOBAL TRACKING WHILE WALKING, JOGGING AND RUNNING. Where the reference steps, the foot goals can carry the world error back: placement of the next footholds, travel speed, heading correction through the feet, and the limit on the base error. Look at whether the robot lags, overshoots or cuts turns, and whether the planner's capture-point goal fights the return to the reference."
+ },
+ "s3": {
+  "sets": "practice_lafan:40-60,practice_everyday:80-120,practice_floor:32-48",
+  "focus": "THE STATE ESTIMATOR AND THE FUSION OF THE MEASURED BASE. Questions: how large are the errors of the estimated position, velocity and heading against the truth (write your own diagnostic script that imports the referee's modules), what limits them, does the held and heavy-tailed structure of the odometry's noise (10 Hz corrections) allow a better filter, can the age of the readings be estimated, does the heading estimate help or hurt, can payload and drive gains be estimated from the residuals, which estimator errors cause falls in `hard`?"
+ },
+ "s4": {
+  "sets": "practice_lafan:60-80,practice_everyday:120-160,practice_floor:48-64",
+  "focus": "THE PALMS IN THE WORLD AND THE USE OF THE EE DELTA. `obs.ee` carries uniform noise of 2 cm and 0.10 in rot6d per reading. Questions: which part of the palm error comes from the base, which from the arms; can the hidden payload be identified and fed into the planner's model; do weight and reach of the palm term suit walking and standing alike; should palm orientation enter; when does the palm term cost balance; can waist and arms compensate for a base error that the feet have not yet removed?"
+ },
+ "s5": {
+  "sets": "practice_floor:64-104,practice_lafan:80-95,practice_everyday:160-180",
+  "focus": "MOTIONS ON THE FLOOR: crawling, all fours, kneeling, rolling, falling and getting up. They have the largest heading error and nearly all planner faults (`faults`: the plan failed and the drives hold the estimated pose for one step). Questions: what triggers the faults, where does the heading error arise and why is it not corrected, does the position error need hands and knees to step back, is the estimator right about contacts of hands, knees and shins, are the gains for low postures right for the G1? The program of Xie, Wang, & Yue for the X2 robot (github.com/fxxie2/cbwbt_blog, code/controllers/x2, MIT) is better on the floor and may be read for ideas."
+ },
+ "s6": {
+  "sets": "practice_lafan:95-115,practice_everyday:180-220,practice_floor:104-112",
+  "focus": "SURVIVING SHOVES AND THE `hard` CONDITION. A shove changes the base velocity by up to 0.5 m/s in x and y and 0.5-0.8 rad/s in rotation every 4 to 6 s; `hard` adds late, jittering and lost commands, weak motors with dry friction, wrong masses, an IMU mounted askew, a sloping floor and a worse measured base. Find out what a run looks like from the shove to the failure: does the robot fall, or does it drift beyond 0.5 m while it catches itself? Ideas to examine, not orders: a reflex step at the predicted capture point; softer posture terms for a short time after a shove; delay handling; friction-aware limits; a return to the reference after the catch. Session s1 works on corrective steps while standing: read its lessons so that you build one common stepping mechanism and not two."
+ },
+ "s7": {
+  "sets": "practice_lafan:115-140,practice_everyday:220-260,practice_floor:112-120",
+  "focus": "DYNAMIC MOTIONS: jumps, hops, fast turns, pirouettes, dances, fights, sprints. Find the largest clusters of falls and of drift. The motions were fitted to the robot by kinematics alone, so some are at or beyond what motors and friction allow: the program has to decide what to give up, and the score wants it to stay up and near the world position first. Ideas to examine, not orders: when to bend the reference towards what is feasible, landing preparation, spin control through the feet, horizon and gains in flight."
+ },
+ "s8": {
+  "sets": "practice_lafan:140-160,practice_everyday:260-320,practice_floor:120-128",
+  "focus": "THE CONSTANTS. The planner's gains were fitted by automatic search on another robot (AgiBot X2, 42 kg) for a score that did not know the world position. Expose groups of gains as macros and search them with `tune` (a few parameters at a time, enough motions that the choice is not noise). First find out by single changes which groups matter at all. Confirm every result with `eval` on motions and seeds that the search did not use before you promote. When other sessions change the structure, rebase and tune again: the best constants move. A group that brings nothing goes back to its old value."
+ }
+}

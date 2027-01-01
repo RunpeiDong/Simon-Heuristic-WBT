@@ -1,0 +1,86 @@
+{
+ "diag": {
+  "session": "s5",
+  "when": "you want to know whether the filter or the planner is wrong in a run, or one line per run",
+  "how": "sessions/s5/tools/diag.py DIR rows --on SETS --seeds 0-3 (sorted list of runs) and diag.py DIR est CLIP SEED [cond] --every 10 (robot-ref, estimate-truth, odometry-truth over time, fault steps). Copy it; it only uses lab.py's functions.",
+  "step": 1
+ },
+ "offline_filter_replay": {
+  "session": "s3",
+  "when": "changing anything in estimator.c, or asking how good the estimate is",
+  "how": "sessions/s3/tools: record.py DIR SETS SEEDS CONDS /tmp/X.pkl stores every call's sensor packet, targets, odometry and the truth of closed-loop runs on the pod (684 runs in 30 s); replay.py DIR [--def 'NAME=V'] [--pars JSON] runs the filter alone over them (12 s) and prints velocity/tilt/position errors per condition, or fits macros by cross-entropy. No chaos of the closed loop, so a 2 % change of the error is visible at once. diag.py hands true values to the planner (oracle) to price each error.",
+  "step": 3
+ },
+ "paired-timing": {
+  "session": "s6",
+  "when": "you want to know what a change costs in ms although the pod is loaded",
+  "how": "sessions/s6/tools/ab.py 'DIR|DEFINES' 'DIR2|DEFINES' ...: all variants see the same observations in one process in rotating order, the first one drives; prints medians of filter / planner / whole act and the paired difference. Resolution about 0.02 ms.",
+  "step": 4
+ },
+ "multi-variant": {
+  "session": "s6",
+  "when": "you compare several macro settings of one program",
+  "how": "sessions/s6/tools/multi.py DIR --seeds 0-1 --conditions train,hard '' 'A=1' 'A=2 B=3' [--inc]: every variant paired against the first; two benches at a time, 16 workers each, so the same load as one lab.py eval.",
+  "step": 4
+ },
+ "disturbance-ablation": {
+  "session": "s6",
+  "when": "you want to know which hidden disturbance or unknown is worth working on",
+  "how": "sessions/s6/tools/ablate.py DIR [--condition hard|train] [--on ..] [--seeds ..] none push drag motor ORACLE GRIPTRUE ...: each name removes one factor in memory (a+b removes two), ORACLE hands true joint friction to filter and planner, GRIPTRUE the true foot friction to the planner. Paired against the first.",
+  "step": 10
+ },
+ "design": {
+  "session": "s2",
+  "when": "many constants may be wrong at once and single tests drown in noise (two runs of identical physics differ in 10 percent of the outcomes)",
+  "how": "sessions/s2/design.py DIR OUT N '{\"MACRO\":value,...}': random multipliers on all K[] (through GM) and the given macros, mirrored pairs, fresh motions per pair; analyse.py OUT prints the slopes with errors by condition; step.py SCALE TMIN OUT writes the step as a GM=/macro define; cmpr.py DIR SEEDS CONDS DEF1 DEF2 (SETS, BASE, W from the environment) is a cached paired test. oracle.py tests any patch of the plant or controller in pairs.",
+  "step": 13
+ },
+ "sanitize": {
+  "session": "s5",
+  "when": "before a promotion of new C code, or when a result depends on the compiler",
+  "how": "sessions/s5/tools/sanitize.py DIR ON CONDS ubsan (or asan): compiles plan.c and estimator.c with the sanitizer and runs the motions; prints distinct reports. Lift the clock limits in a copy first (stop_at, exact stages, sweeps), otherwise slow instrumented plans are thrown away and everything falls.",
+  "step": 17
+ },
+ "both_finish_compare": {
+  "session": "s4",
+  "when": "a change must be judged although a few flipped runs hide it",
+  "how": "sessions/s4/t.py DIR SEEDS 'DEFS' 'DEFS' .. (ON=sets CONDS=train,hard WORKERS=n LIST=1 BASE=dir): incumbent rows are cached, all variants share motions and draws; prints the paired change over the runs that BOTH programs finish (s.e. about .0006 for 900 runs) apart from the number of finished runs (s.e. about sqrt(flips)). Precision shows with 900 runs, falls need the flips of several samples added up.",
+  "step": 18
+ },
+ "clock_error_regression": {
+  "session": "s4",
+  "when": "clean runs are slightly late or early everywhere",
+  "how": "sessions/s4/lag.py DIR SEED COND (ON=..): regression of palm and joint errors on the reference's velocity, acceleration and holding torque. One slope common to all joints = a wrong instant of the reference (found the 20 ms rounding of the delay, v16); a slope on the torque = missing feed-forward.",
+  "step": 18
+ },
+ "error_time_profile": {
+  "session": "s4",
+  "when": "asking where the remaining error lives",
+  "how": "sessions/s4/diag.py DIR SEED COND 'DEFS' (ON=..): base, palm and estimator errors by reference speed and by time since the start or the last shove, load estimate against truth; sessions/s4/hid.py regresses the quiet error of each run on every hidden parameter (R2 against chance).",
+  "step": 18
+ },
+ "shove_survival": {
+  "session": "s4",
+  "when": "strong shoves",
+  "how": "sessions/s4/imp.py after t.py with CONDS=push: survival per shove by speed given to the body, standing/moving, friction; sessions/s4/kick.py DIR CLIP VX VY DX DY: clean run with a pure start velocity, CoM, CoP and feet over time.",
+  "step": 18
+ },
+ "no_clock_pairs": {
+  "session": "s7",
+  "when": "comparing two versions on a loaded pod, or proving that a change touches nothing but its target",
+  "how": "sessions/s7/tools/ev.py -n: base = the incumbent copied by mkbase.py with '#ifdef NOCLOCK return 0;' in plan.c cpu(), all variants compiled with -DNOCLOCK. Equal programs then give equal runs, so 'rescued 0 lost 0, +0.0000' proves that a patch is silent elsewhere (2,064 runs for the flips). Several define-variants in one call, -l N lists the worst and rescued runs.",
+  "step": 20
+ },
+ "kind_specific_tuning": {
+  "session": "s7",
+  "when": "a rare kind of motion fails and the gate can not see it",
+  "how": "sessions/s7/tools: flipsum.py (physics of each run at take-off and landing, one line per motion: tells WHICH quantity is missing), flipclass.py (phase of the failure), fliptune.py (cross-entropy over ~20 constants with 200 runs per candidate, fresh seeds every generation, a graded score: success + .5 x share of the motion survived), film.py (fresh-seed check). Order that worked: compare the reference with physics first (its own free fall was 7.2 m/s2), bend the reference, then costs, then constants; the last step gave least.",
+  "step": 20
+ },
+ "paired-sweep": {
+  "session": "s1",
+  "when": "you compare many macro settings of a folder, by finished runs and by the error of runs that both finish",
+  "how": "sessions/s1/tools/sw.py SETS SEEDS CONDS 'DEFS' 'DEFS' ...; DIR, BASE, REF, CM from the environment; cached; prints loss with interval, rescued/lost, failures per condition, both-finish change. shove.py (outcome of strong shoves by speed), same.py (equal runs), flip.py, steady.py, joints.py, prof_patch.py + prof_run.py (cycles by section) are beside it.",
+  "step": 20
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "n": 2,
+ "session": "s4",
+ "note": "palms take over base errors up to 30 cm (PALM_REACH .05->.30, gain 700); EE integral off: it read the arms' own compensation of the base error as sag and fought it",
+ "hash": "7346e090078e9fe8",
+ "tries": 0,
+ "gate": {
+  "time": "2026-12-31 16:08:24",
+  "loss": -0.06703,
+  "ci": [
+   -0.08626,
+   -0.04834
+  ],
+  "runs": 780,
+  "successes": 39
+ },
+ "lessons": [
+  "E007",
+  "E013",
+  "E019"
+ ]
+}

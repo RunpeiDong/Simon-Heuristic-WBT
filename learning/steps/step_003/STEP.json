@@ -1,0 +1,21 @@
+{
+ "n": 3,
+ "session": "s3",
+ "note": "filter: held error of the odometry and accelerometer offset as states, age of the readings from the turns, all noise constants refitted offline on recorded runs; velocity error 3.9 -> 2.5 cm/s (train), 6.2 -> 3.7 (hard)",
+ "hash": "fc2667aba1f01699",
+ "tries": 0,
+ "gate": {
+  "time": "2026-12-31 16:24:13",
+  "loss": -0.02274,
+  "ci": [
+   -0.03467,
+   -0.01063
+  ],
+  "runs": 780,
+  "successes": 8
+ },
+ "lessons": [
+  "E010",
+  "E033"
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "preview": false,
+ "step": 21,
+ "about": "The same programs and evaluator on a copy of the motions in which 104 of the 228 files have their broken last frame replaced by the last good one. All motions of the four sets together; the official result is the one on the published files.",
+ "files_repaired": 104,
+ "rows": [
+  {
+   "tracker": "ours",
+   "name": "SIMON (Heuristic HERO-S)",
+   "reads_position": true,
+   "runs": 228,
+   "failed": 19,
+   "failed_official": 32,
+   "sets": {
+    "locomotion": {
+     "failed": 5,
+     "failed_official": 15
+    },
+    "manipulation": {
+     "failed": 0,
+     "failed_official": 0
+    },
+    "ground": {
+     "failed": 6,
+     "failed_official": 7
+    },
+    "dance": {
+     "failed": 8,
+     "failed_official": 10
+    }
+   },
+   "progress": 96.09,
+   "base_cm": 2.54,
+   "base_end_cm": 4.01,
+   "palms_cm": 3.63
+  },
+  {
+   "tracker": "hero_s",
+   "name": "HERO-S",
+   "reads_position": true,
+   "runs": 228,
+   "failed": 85,
+   "failed_official": 85,
+   "sets": {
+    "locomotion": {
+     "failed": 12,
+     "failed_official": 12
+    },
+    "manipulation": {
+     "failed": 2,
+     "failed_official": 2
+    },
+    "ground": {
+     "failed": 51,
+     "failed_official": 51
+    },
+    "dance": {
+     "failed": 20,
+     "failed_official": 20
+    }
+   },
+   "progress": 82.91,
+   "base_cm": 8.41,
+   "base_end_cm": 22.39,
+   "palms_cm": 9.91
+  },
+  {
+   "tracker": "cbwbt",
+   "name": "Xie, Wang, & Yue",
+   "reads_position": false,
+   "runs": 228,
+   "failed": 25,
+   "failed_official": 35,
+   "sets": {
+    "locomotion": {
+     "failed": 10,
+     "failed_official": 20
+    },
+    "manipulation": {
+     "failed": 0,
+     "failed_official": 0
+    },
+    "ground": {
+     "failed": 7,
+     "failed_official": 7
+    },
+    "dance": {
+     "failed": 8,
+     "failed_official": 8
+    }
+   },
+   "progress": 93.83,
+   "base_cm": 39.8,
+   "base_end_cm": 69.25,
+   "palms_cm": 40.98
+  },
+  {
+   "tracker": "heuristic_humanoid",
+   "name": "heuristic-humanoid (Zichong's)",
+   "reads_position": false,
+   "runs": 228,
+   "failed": 116,
+   "failed_official": 116,
+   "sets": {
+    "locomotion": {
+     "failed": 22,
+     "failed_official": 22
+    },
+    "manipulation": {
+     "failed": 4,
+     "failed_official": 4
+    },
+    "ground": {
+     "failed": 59,
+     "failed_official": 59
+    },
+    "dance": {
+     "failed": 31,
+     "failed_official": 31
+    }
+   },
+   "progress": 77.08,
+   "base_cm": 48.03,
+   "base_end_cm": 104.12,
+   "palms_cm": 50.2
+  },
+  {
+   "tracker": "sonic",
+   "name": "SONIC v1.0",
+   "reads_position": false,
+   "runs": 228,
+   "failed": 26,
+   "failed_official": 26,
+   "sets": {
+    "locomotion": {
+     "failed": 0,
+     "failed_official": 0
+    },
+    "manipulation": {
+     "failed": 0,
+     "failed_official": 0
+    },
+    "ground": {
+     "failed": 25,
+     "failed_official": 25
+    },
+    "dance": {
+     "failed": 1,
+     "failed_official": 1
+    }
+   },
+   "progress": 96.12,
+   "base_cm": 44.11,
+   "base_end_cm": 88.83,
+   "palms_cm": 45.65
+  },
+  {
+   "tracker": "mimicnow",
+   "name": "MimicNow",
+   "reads_position": false,
+   "runs": 228,
+   "failed": 25,
+   "failed_official": 25,
+   "sets": {
+    "locomotion": {
+     "failed": 0,
+     "failed_official": 0
+    },
+    "manipulation": {
+     "failed": 0,
+     "failed_official": 0
+    },
+    "ground": {
+     "failed": 23,
+     "failed_official": 23
+    },
+    "dance": {
+     "failed": 2,
+     "failed_official": 2
+    }
+   },
+   "progress": 95.96,
+   "base_cm": 59.36,
+   "base_end_cm": 120.07,
+   "palms_cm": 60.83
+  }
+ ]
+}

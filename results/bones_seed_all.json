@@ -1,0 +1,11 @@
+{
+ "preview": false,
+ "step": 21,
+ "about": "All 129,514 standard motions, one run each, condition train. A run also fails when the base is more than 0.5 m from the reference.",
+ "motions": 129514,
+ "finished": 127954,
+ "fell": 1472,
+ "away": 88,
+ "base_cm": 3.49,
+ "palms_cm": 3.5
+}

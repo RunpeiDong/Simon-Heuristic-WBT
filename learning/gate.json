@@ -1,0 +1,6 @@
+{
+ "about": "Rules of the gate, copied into a run by `lab.py init`. fixed: validation lists, run in every condition. fresh: number of random motions of BONES-SEED per condition, new ones for every attempt. limits: see judge() in lab.py.",
+ "fixed": "valid_lafan,valid_everyday,valid_floor",
+ "fresh": {"train": 1400, "hard": 900, "clean": 500, "push": 600},
+ "limits": {"lost_share": 0.005, "start_ms": 1.7, "step_ms": 4.5, "slow_ms": 25, "slow_ratio": 1.5, "faults": 5, "source_kb": 180}
+}

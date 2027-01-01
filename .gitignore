@@ -1,0 +1,21 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
+*.so
+*.dylib
+# made by the tools
+/runs/
+/third_party/
+/data/*
+!/data/README.md
+MUJOCO_LOG.TXT
+# never to be committed: weights and motions
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+!/examples/example_g1.npz

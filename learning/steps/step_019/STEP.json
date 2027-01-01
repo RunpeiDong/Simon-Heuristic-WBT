@@ -1,0 +1,26 @@
+{
+ "n": 19,
+ "session": "s1",
+ "note": "strong shoves: storm flag on the speed of the capture point with spin (>.7-1 m/s): upright trunk x4, spin counted double, feet and palms let go, larger commands (factors by s6); speed towards the place is no disturbance, broken plan made once more (s4); flight rules removed",
+ "hash": "84c06c963a88748d",
+ "tries": 0,
+ "quiet_ms": 3.42,
+ "gate": {
+  "time": "2026-12-31 21:09:03",
+  "loss": -0.00634,
+  "ci": [
+   -0.01046,
+   -0.00204
+  ],
+  "runs": 3920,
+  "successes": 54
+ },
+ "lessons": [
+  "E140",
+  "E142",
+  "E150",
+  "E164",
+  "E176",
+  "E182"
+ ]
+}

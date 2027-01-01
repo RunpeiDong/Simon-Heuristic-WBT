@@ -1,0 +1,24 @@
+{
+ "n": 12,
+ "session": "s4",
+ "note": "palm weight 2000 (x.35 while shaken), palm orientation weight 120, base x/y weight x80 while calm, shaken from 4.5 cm on",
+ "hash": "bc973f3712c83a2c",
+ "tries": 0,
+ "quiet_ms": 2.9,
+ "gate": {
+  "time": "2026-12-31 17:55:39",
+  "loss": -0.0109,
+  "ci": [
+   -0.01994,
+   -0.0025
+  ],
+  "runs": 1770,
+  "successes": 6
+ },
+ "lessons": [
+  "E048",
+  "E053",
+  "E064",
+  "E069"
+ ]
+}

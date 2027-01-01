@@ -1,0 +1,23 @@
+{
+ "n": 9,
+ "session": "s4",
+ "note": "base x/y weight x40 while the robot is calm, x1 for 1 s after its capture point was off by > 3 cm; the base's own goal goes home 15 cm although the feet keep their offset",
+ "hash": "fb39c0cc87703b43",
+ "tries": 0,
+ "quiet_ms": 2.74,
+ "gate": {
+  "time": "2026-12-31 17:20:16",
+  "loss": -0.01362,
+  "ci": [
+   -0.0203,
+   -0.0067
+  ],
+  "runs": 1770,
+  "successes": -8
+ },
+ "lessons": [
+  "E034",
+  "E048",
+  "E053"
+ ]
+}

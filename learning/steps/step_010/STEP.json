@@ -1,0 +1,28 @@
+{
+ "n": 10,
+ "session": "s6",
+ "note": "the filter identifies dry friction, stiffness and damping of each leg and waist drive (45 states); filter, replay, first stage and coarse stages of the plan use them",
+ "hash": "66b54e0f197d91e8",
+ "tries": 0,
+ "quiet_ms": 2.81,
+ "gate": {
+  "time": "2026-12-31 17:35:14",
+  "loss": -0.01844,
+  "ci": [
+   -0.02573,
+   -0.01101
+  ],
+  "runs": 1770,
+  "successes": 28
+ },
+ "lessons": [
+  "E037",
+  "E040",
+  "E045",
+  "E055",
+  "E059",
+  "E060",
+  "E061",
+  "E063"
+ ]
+}

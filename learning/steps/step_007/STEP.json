@@ -1,0 +1,27 @@
+{
+ "n": 7,
+ "session": "s5",
+ "note": "exact derivatives in the planner's linear model: lever arms of the sole contacts (corner velocity and turning shear) and the change of linear momentum with the pose (from the X2 program, MIT)",
+ "hash": "74ab5cfd54564575",
+ "tries": 0,
+ "quiet_ms": 2.68,
+ "gate": {
+  "time": "2026-12-31 16:53:20",
+  "loss": -0.02835,
+  "ci": [
+   -0.04223,
+   -0.01431
+  ],
+  "runs": 780,
+  "successes": 28
+ },
+ "lessons": [
+  "E021",
+  "E022",
+  "E029",
+  "E030",
+  "E039",
+  "E041",
+  "E044"
+ ]
+}

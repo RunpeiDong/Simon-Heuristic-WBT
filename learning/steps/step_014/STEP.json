@@ -1,0 +1,23 @@
+{
+ "n": 14,
+ "session": "s4",
+ "note": "filter: constant error of the odometry from the start: every place within 5 cm of the reference equally likely, reading off by 3 cm; the posterior mean is taken off all readings",
+ "hash": "2256aae3499797e7",
+ "tries": 0,
+ "quiet_ms": 2.91,
+ "gate": {
+  "time": "2026-12-31 18:03:07",
+  "loss": -0.00805,
+  "ci": [
+   -0.01364,
+   -0.00251
+  ],
+  "runs": 1770,
+  "successes": 5
+ },
+ "lessons": [
+  "E053",
+  "E064",
+  "E069"
+ ]
+}

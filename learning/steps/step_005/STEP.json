@@ -1,0 +1,24 @@
+{
+ "n": 5,
+ "session": "s6",
+ "note": "two iLQR sweeps per step instead of one: the plan had not converged (wild swing legs, falls)",
+ "hash": "894b3f0360e9585e",
+ "tries": 0,
+ "quiet_ms": 2.63,
+ "gate": {
+  "time": "2026-12-31 16:38:44",
+  "loss": -0.01963,
+  "ci": [
+   -0.0346,
+   -0.00479
+  ],
+  "runs": 780,
+  "successes": 12
+ },
+ "lessons": [
+  "E016",
+  "E020",
+  "E025",
+  "E037"
+ ]
+}
